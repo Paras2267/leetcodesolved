@@ -37,3 +37,4 @@ Filed under their main topic, but they use this one too.
 | 202 | [Happy Number](../Hash-Table/0202-happy-number/README.md) | Hash Table | Easy | Solved |
 | 204 | [Count Primes](../Array/0204-count-primes/README.md) | Array | Medium | Solved |
 | 3300 | [Minimum Element After Replacement With Digit Sum](../Array/3300-minimum-element-after-replacement-with-digit-sum/README.md) | Array | Easy | Solved |
+| 3895 | [Count Digit Appearances](../Array/3895-count-digit-appearances/README.md) | Array | Medium | Solved |

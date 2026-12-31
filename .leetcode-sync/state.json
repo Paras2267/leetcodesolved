@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 0,
+  "synced_through": 2228127225,
   "problems": {
     "add-two-integers": {
       "id": "2235",
@@ -865,6 +865,114 @@
       },
       "submissions": [
         {"id":2227677800,"status":"Accepted","lang":"cpp","timestamp":1798571277,"runtime":"3 ms","memory":"42.1 MB"}
+      ]
+    },
+    "count-digit-appearances": {
+      "id": "3895",
+      "title": "Count Digit Appearances",
+      "slug": "count-digit-appearances",
+      "difficulty": "Medium",
+      "tags": ["Array","Math"],
+      "topic": "Array",
+      "dir": "Array/3895-count-digit-appearances",
+      "first_attempt_at": 1798571887,
+      "last_attempt_at": 1798571887,
+      "solved_at": 1798571887,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2227682523,"status":"Accepted","lang":"cpp","timestamp":1798571887,"runtime":"1 ms","memory":"36.7 MB"}
+      },
+      "submissions": [
+        {"id":2227682523,"status":"Accepted","lang":"cpp","timestamp":1798571887,"runtime":"1 ms","memory":"36.7 MB"}
+      ]
+    },
+    "check-if-all-as-appears-before-all-bs": {
+      "id": "2124",
+      "title": "Check if All A's Appears Before All B's",
+      "slug": "check-if-all-as-appears-before-all-bs",
+      "difficulty": "Easy",
+      "tags": ["String"],
+      "topic": "String",
+      "dir": "String/2124-check-if-all-as-appears-before-all-bs",
+      "first_attempt_at": 1798572157,
+      "last_attempt_at": 1798572157,
+      "solved_at": 1798572157,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2227684606,"status":"Accepted","lang":"cpp","timestamp":1798572157,"runtime":"0 ms","memory":"8.3 MB"}
+      },
+      "submissions": [
+        {"id":2227684606,"status":"Accepted","lang":"cpp","timestamp":1798572157,"runtime":"0 ms","memory":"8.3 MB"}
+      ]
+    },
+    "kth-distinct-string-in-an-array": {
+      "id": "2053",
+      "title": "Kth Distinct String in an Array",
+      "slug": "kth-distinct-string-in-an-array",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table","String","Counting"],
+      "topic": "Array",
+      "dir": "Array/2053-kth-distinct-string-in-an-array",
+      "first_attempt_at": 1798623134,
+      "last_attempt_at": 1798623134,
+      "solved_at": 1798623134,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2228043592,"status":"Accepted","lang":"cpp","timestamp":1798623134,"runtime":"6 ms","memory":"18.4 MB"}
+      },
+      "submissions": [
+        {"id":2228043592,"status":"Accepted","lang":"cpp","timestamp":1798623134,"runtime":"6 ms","memory":"18.4 MB"}
+      ]
+    },
+    "longest-common-prefix": {
+      "id": "14",
+      "title": "Longest Common Prefix",
+      "slug": "longest-common-prefix",
+      "difficulty": "Easy",
+      "tags": ["Array","String","Trie"],
+      "topic": "Array",
+      "dir": "Array/0014-longest-common-prefix",
+      "first_attempt_at": 1798628773,
+      "last_attempt_at": 1798628773,
+      "solved_at": 1798628773,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2228103454,"status":"Accepted","lang":"cpp","timestamp":1798628773,"runtime":"0 ms","memory":"11.6 MB"}
+      },
+      "submissions": [
+        {"id":2228103454,"status":"Accepted","lang":"cpp","timestamp":1798628773,"runtime":"0 ms","memory":"11.6 MB"}
+      ]
+    },
+    "rotate-string": {
+      "id": "796",
+      "title": "Rotate String",
+      "slug": "rotate-string",
+      "difficulty": "Easy",
+      "tags": ["String","String Matching"],
+      "topic": "String",
+      "dir": "String/0796-rotate-string",
+      "first_attempt_at": 1798630374,
+      "last_attempt_at": 1798630374,
+      "solved_at": 1798630374,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2228117627,"status":"Accepted","lang":"cpp","timestamp":1798630374,"runtime":"1 ms","memory":"8.1 MB"}
+      },
+      "submissions": [
+        {"id":2228117627,"status":"Accepted","lang":"cpp","timestamp":1798630374,"runtime":"1 ms","memory":"8.1 MB"}
+      ]
+    },
+    "valid-anagram": {
+      "id": "242",
+      "title": "Valid Anagram",
+      "slug": "valid-anagram",
+      "difficulty": "Easy",
+      "tags": ["Hash Table","String","Sorting"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/0242-valid-anagram",
+      "first_attempt_at": 1798631471,
+      "last_attempt_at": 1798631471,
+      "solved_at": 1798631471,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2228127225,"status":"Accepted","lang":"cpp","timestamp":1798631471,"runtime":"5 ms","memory":"9.6 MB"}
+      },
+      "submissions": [
+        {"id":2228127225,"status":"Accepted","lang":"cpp","timestamp":1798631471,"runtime":"5 ms","memory":"9.6 MB"}
       ]
     }
   }
