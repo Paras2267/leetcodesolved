@@ -4,7 +4,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 51 | 50 | 1 | 37 | 13 | 0 | 2026-12-30 |
+| 52 | 51 | 1 | 38 | 13 | 0 | 2026-12-31 |
 
 ## Topics
 
@@ -12,9 +12,9 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | --- | --- | --- | --- | --- | --- | --- |
 | [Array](Array/README.md) | 23 | 22 | 1 | 16 | 7 | 0 |
 | [Math](Math/README.md) | 18 | 18 | 0 | 13 | 5 | 0 |
+| [String](String/README.md) | 4 | 4 | 0 | 3 | 1 | 0 |
 | [Two Pointers](Two-Pointers/README.md) | 4 | 4 | 0 | 4 | 0 | 0 |
 | [Hash Table](Hash-Table/README.md) | 3 | 3 | 0 | 2 | 1 | 0 |
-| [String](String/README.md) | 3 | 3 | 0 | 2 | 1 | 0 |
 
 ## Not solved yet
 
@@ -26,6 +26,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-31 | [58. Length of Last Word](String/0058-length-of-last-word/README.md) | Accepted | cpp |
 | 2026-12-30 | [242. Valid Anagram](Hash-Table/0242-valid-anagram/README.md) | Accepted | cpp |
 | 2026-12-30 | [796. Rotate String](String/0796-rotate-string/README.md) | Accepted | cpp |
 | 2026-12-30 | [14. Longest Common Prefix](Array/0014-longest-common-prefix/README.md) | Accepted | cpp |
@@ -40,13 +41,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-29 | [189. Rotate Array](Array/0189-rotate-array/README.md) | Accepted | cpp |
 | 2026-12-29 | [189. Rotate Array](Array/0189-rotate-array/README.md) | Accepted | cpp |
 | 2026-12-29 | [189. Rotate Array](Array/0189-rotate-array/README.md) | Time Limit Exceeded | cpp |
-| 2026-12-29 | [1. Two Sum](Array/0001-two-sum/README.md) | Accepted | cpp |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 50 | 106 |
+| 2026-12 | 51 | 107 |
 
 ## All problems
 
@@ -59,6 +59,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 26 | [Remove Duplicates from Sorted Array](Array/0026-remove-duplicates-from-sorted-array/README.md) | [Array](Array/README.md) | Easy | Solved | 3 | 2026-12-27 | 2026-12-27 |
 | 29 | [Divide Two Integers](Math/0029-divide-two-integers/README.md) | [Math](Math/README.md) | Medium | Solved | 4 | 2026-12-20 | 2026-12-21 |
 | 50 | [Pow(x, n)](Math/0050-powx-n/README.md) | [Math](Math/README.md) | Medium | Solved | 2 | 2026-12-19 | 2026-12-20 |
+| 58 | [Length of Last Word](String/0058-length-of-last-word/README.md) | [String](String/README.md) | Easy | Solved | 1 | 2026-12-31 | 2026-12-31 |
 | 69 | [Sqrt(x)](Math/0069-sqrtx/README.md) | [Math](Math/README.md) | Easy | Solved | 9 | 2026-12-15 | 2026-12-16 |
 | 70 | [Climbing Stairs](Math/0070-climbing-stairs/README.md) | [Math](Math/README.md) | Easy | Solved | 1 | 2026-12-16 | 2026-12-16 |
 | 125 | [Valid Palindrome](Two-Pointers/0125-valid-palindrome/README.md) | [Two Pointers](Two-Pointers/README.md) | Easy | Solved | 1 | 2026-12-26 | 2026-12-26 |

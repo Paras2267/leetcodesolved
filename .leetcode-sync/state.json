@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2228127225,
+  "synced_through": 2228689381,
   "problems": {
     "add-two-integers": {
       "id": "2235",
@@ -973,6 +973,24 @@
       },
       "submissions": [
         {"id":2228127225,"status":"Accepted","lang":"cpp","timestamp":1798631471,"runtime":"5 ms","memory":"9.6 MB"}
+      ]
+    },
+    "length-of-last-word": {
+      "id": "58",
+      "title": "Length of Last Word",
+      "slug": "length-of-last-word",
+      "difficulty": "Easy",
+      "tags": ["String"],
+      "topic": "String",
+      "dir": "String/0058-length-of-last-word",
+      "first_attempt_at": 1798701031,
+      "last_attempt_at": 1798701031,
+      "solved_at": 1798701031,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2228689381,"status":"Accepted","lang":"cpp","timestamp":1798701031,"runtime":"0 ms","memory":"8.9 MB"}
+      },
+      "submissions": [
+        {"id":2228689381,"status":"Accepted","lang":"cpp","timestamp":1798701031,"runtime":"0 ms","memory":"8.9 MB"}
       ]
     }
   }
