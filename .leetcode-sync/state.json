@@ -1,0 +1,319 @@
+{
+  "version": 1,
+  "synced_through": 0,
+  "problems": {
+    "add-two-integers": {
+      "id": "2235",
+      "title": "Add Two Integers",
+      "slug": "add-two-integers",
+      "difficulty": "Easy",
+      "tags": ["Math"],
+      "topic": "Math",
+      "dir": "Math/2235-add-two-integers",
+      "first_attempt_at": 1797251696,
+      "last_attempt_at": 1797251830,
+      "solved_at": 1797251830,
+      "languages": {
+        "c": {"file":"solution.c","id":2216870971,"status":"Accepted","lang":"c","timestamp":1797251830,"runtime":"0 ms","memory":"8.4 MB"}
+      },
+      "submissions": [
+        {"id":2216869772,"status":"Compile Error","lang":"c","timestamp":1797251696,"runtime":null,"memory":null},
+        {"id":2216870971,"status":"Accepted","lang":"c","timestamp":1797251830,"runtime":"0 ms","memory":"8.4 MB"}
+      ]
+    },
+    "palindrome-number": {
+      "id": "9",
+      "title": "Palindrome Number",
+      "slug": "palindrome-number",
+      "difficulty": "Easy",
+      "tags": ["Math"],
+      "topic": "Math",
+      "dir": "Math/0009-palindrome-number",
+      "first_attempt_at": 1797252344,
+      "last_attempt_at": 1797252859,
+      "solved_at": 1797252859,
+      "languages": {
+        "c": {"file":"solution.c","id":2216881135,"status":"Accepted","lang":"c","timestamp":1797252859,"runtime":"5 ms","memory":"8.7 MB"}
+      },
+      "submissions": [
+        {"id":2216875968,"status":"Wrong Answer","lang":"c","timestamp":1797252344,"runtime":null,"memory":null},
+        {"id":2216878565,"status":"Wrong Answer","lang":"c","timestamp":1797252602,"runtime":null,"memory":null},
+        {"id":2216878756,"status":"Runtime Error","lang":"c","timestamp":1797252620,"runtime":null,"memory":null},
+        {"id":2216879817,"status":"Runtime Error","lang":"c","timestamp":1797252729,"runtime":null,"memory":null},
+        {"id":2216880468,"status":"Runtime Error","lang":"c","timestamp":1797252793,"runtime":null,"memory":null},
+        {"id":2216880816,"status":"Runtime Error","lang":"c","timestamp":1797252826,"runtime":null,"memory":null},
+        {"id":2216881135,"status":"Accepted","lang":"c","timestamp":1797252859,"runtime":"5 ms","memory":"8.7 MB"}
+      ]
+    },
+    "power-of-two": {
+      "id": "231",
+      "title": "Power of Two",
+      "slug": "power-of-two",
+      "difficulty": "Easy",
+      "tags": ["Math","Bit Manipulation","Recursion"],
+      "topic": "Math",
+      "dir": "Math/0231-power-of-two",
+      "first_attempt_at": 1797253747,
+      "last_attempt_at": 1797676341,
+      "solved_at": 1797676341,
+      "languages": {
+        "c": {"file":"solution.c","id":2220403745,"status":"Accepted","lang":"c","timestamp":1797676341,"runtime":"0 ms","memory":"8.3 MB"}
+      },
+      "submissions": [
+        {"id":2216890594,"status":"Wrong Answer","lang":"c","timestamp":1797253747,"runtime":null,"memory":null},
+        {"id":2216893469,"status":"Compile Error","lang":"c","timestamp":1797254002,"runtime":null,"memory":null},
+        {"id":2216893629,"status":"Wrong Answer","lang":"c","timestamp":1797254016,"runtime":null,"memory":null},
+        {"id":2216895921,"status":"Compile Error","lang":"c","timestamp":1797254221,"runtime":null,"memory":null},
+        {"id":2216896208,"status":"Wrong Answer","lang":"c","timestamp":1797254248,"runtime":null,"memory":null},
+        {"id":2216901586,"status":"Compile Error","lang":"c","timestamp":1797254730,"runtime":null,"memory":null},
+        {"id":2216901998,"status":"Compile Error","lang":"c","timestamp":1797254764,"runtime":null,"memory":null},
+        {"id":2216902585,"status":"Compile Error","lang":"c","timestamp":1797254814,"runtime":null,"memory":null},
+        {"id":2216903457,"status":"Wrong Answer","lang":"c","timestamp":1797254891,"runtime":null,"memory":null},
+        {"id":2216905545,"status":"Wrong Answer","lang":"c","timestamp":1797255074,"runtime":null,"memory":null},
+        {"id":2216906974,"status":"Wrong Answer","lang":"c","timestamp":1797255200,"runtime":null,"memory":null},
+        {"id":2216911827,"status":"Wrong Answer","lang":"c","timestamp":1797255620,"runtime":null,"memory":null},
+        {"id":2216912082,"status":"Runtime Error","lang":"c","timestamp":1797255642,"runtime":null,"memory":null},
+        {"id":2216912338,"status":"Wrong Answer","lang":"c","timestamp":1797255662,"runtime":null,"memory":null},
+        {"id":2220398453,"status":"Time Limit Exceeded","lang":"c","timestamp":1797675692,"runtime":null,"memory":null},
+        {"id":2220403745,"status":"Accepted","lang":"c","timestamp":1797676341,"runtime":"0 ms","memory":"8.3 MB"}
+      ]
+    },
+    "sqrtx": {
+      "id": "69",
+      "title": "Sqrt(x)",
+      "slug": "sqrtx",
+      "difficulty": "Easy",
+      "tags": ["Math","Binary Search","Newton's Method"],
+      "topic": "Math",
+      "dir": "Math/0069-sqrtx",
+      "first_attempt_at": 1797358882,
+      "last_attempt_at": 1797709767,
+      "solved_at": 1797359435,
+      "languages": {
+        "c": {"file":"solution.c","id":2217912551,"status":"Accepted","lang":"c","timestamp":1797359435,"runtime":"13 ms","memory":"9.1 MB"}
+      },
+      "submissions": [
+        {"id":2217906068,"status":"Runtime Error","lang":"c","timestamp":1797358882,"runtime":null,"memory":null},
+        {"id":2217906552,"status":"Time Limit Exceeded","lang":"c","timestamp":1797358922,"runtime":null,"memory":null},
+        {"id":2217906778,"status":"Time Limit Exceeded","lang":"c","timestamp":1797358940,"runtime":null,"memory":null},
+        {"id":2217906982,"status":"Wrong Answer","lang":"c","timestamp":1797358957,"runtime":null,"memory":null},
+        {"id":2217908899,"status":"Wrong Answer","lang":"c","timestamp":1797359118,"runtime":null,"memory":null},
+        {"id":2217909087,"status":"Wrong Answer","lang":"c","timestamp":1797359134,"runtime":null,"memory":null},
+        {"id":2217909230,"status":"Time Limit Exceeded","lang":"c","timestamp":1797359148,"runtime":null,"memory":null},
+        {"id":2217912551,"status":"Accepted","lang":"c","timestamp":1797359435,"runtime":"13 ms","memory":"9.1 MB"},
+        {"id":2220771203,"status":"Restrictions Failed","lang":"c","timestamp":1797709767,"runtime":null,"memory":null}
+      ]
+    },
+    "climbing-stairs": {
+      "id": "70",
+      "title": "Climbing Stairs",
+      "slug": "climbing-stairs",
+      "difficulty": "Easy",
+      "tags": ["Math","Dynamic Programming","Memoization"],
+      "topic": "Math",
+      "dir": "Math/0070-climbing-stairs",
+      "first_attempt_at": 1797432306,
+      "last_attempt_at": 1797432306,
+      "solved_at": 1797432306,
+      "languages": {
+        "c": {"file":"solution.c","id":2218489055,"status":"Accepted","lang":"c","timestamp":1797432306,"runtime":"0 ms","memory":"8.5 MB"}
+      },
+      "submissions": [
+        {"id":2218489055,"status":"Accepted","lang":"c","timestamp":1797432306,"runtime":"0 ms","memory":"8.5 MB"}
+      ]
+    },
+    "reverse-integer": {
+      "id": "7",
+      "title": "Reverse Integer",
+      "slug": "reverse-integer",
+      "difficulty": "Medium",
+      "tags": ["Math"],
+      "topic": "Math",
+      "dir": "Math/0007-reverse-integer",
+      "first_attempt_at": 1797527659,
+      "last_attempt_at": 1797528425,
+      "solved_at": 1797528425,
+      "languages": {
+        "c": {"file":"solution.c","id":2219335369,"status":"Accepted","lang":"c","timestamp":1797528425,"runtime":"2 ms","memory":"9 MB"}
+      },
+      "submissions": [
+        {"id":2219325424,"status":"Restrictions Failed","lang":"c","timestamp":1797527659,"runtime":null,"memory":null},
+        {"id":2219325605,"status":"Restrictions Failed","lang":"c","timestamp":1797527672,"runtime":null,"memory":null},
+        {"id":2219325773,"status":"Runtime Error","lang":"c","timestamp":1797527685,"runtime":null,"memory":null},
+        {"id":2219328410,"status":"Restrictions Failed","lang":"c","timestamp":1797527882,"runtime":null,"memory":null},
+        {"id":2219334161,"status":"Wrong Answer","lang":"c","timestamp":1797528330,"runtime":null,"memory":null},
+        {"id":2219335369,"status":"Accepted","lang":"c","timestamp":1797528425,"runtime":"2 ms","memory":"9 MB"}
+      ]
+    },
+    "add-digits": {
+      "id": "258",
+      "title": "Add Digits",
+      "slug": "add-digits",
+      "difficulty": "Easy",
+      "tags": ["Math","Simulation","Number Theory"],
+      "topic": "Math",
+      "dir": "Math/0258-add-digits",
+      "first_attempt_at": 1797619476,
+      "last_attempt_at": 1797619476,
+      "solved_at": 1797619476,
+      "languages": {
+        "c": {"file":"solution.c","id":2220045434,"status":"Accepted","lang":"c","timestamp":1797619476,"runtime":"0 ms","memory":"9 MB"}
+      },
+      "submissions": [
+        {"id":2220045434,"status":"Accepted","lang":"c","timestamp":1797619476,"runtime":"0 ms","memory":"9 MB"}
+      ]
+    },
+    "arranging-coins": {
+      "id": "441",
+      "title": "Arranging Coins",
+      "slug": "arranging-coins",
+      "difficulty": "Easy",
+      "tags": ["Math","Binary Search"],
+      "topic": "Math",
+      "dir": "Math/0441-arranging-coins",
+      "first_attempt_at": 1797622650,
+      "last_attempt_at": 1797623091,
+      "solved_at": 1797623091,
+      "languages": {
+        "c": {"file":"solution.c","id":2220068514,"status":"Accepted","lang":"c","timestamp":1797623091,"runtime":"8 ms","memory":"9.1 MB"}
+      },
+      "submissions": [
+        {"id":2220065997,"status":"Wrong Answer","lang":"c","timestamp":1797622650,"runtime":null,"memory":null},
+        {"id":2220067344,"status":"Wrong Answer","lang":"c","timestamp":1797622894,"runtime":null,"memory":null},
+        {"id":2220068098,"status":"Runtime Error","lang":"c","timestamp":1797623021,"runtime":null,"memory":null},
+        {"id":2220068514,"status":"Accepted","lang":"c","timestamp":1797623091,"runtime":"8 ms","memory":"9.1 MB"}
+      ]
+    },
+    "powx-n": {
+      "id": "50",
+      "title": "Pow(x, n)",
+      "slug": "powx-n",
+      "difficulty": "Medium",
+      "tags": ["Math","Recursion"],
+      "topic": "Math",
+      "dir": "Math/0050-powx-n",
+      "first_attempt_at": 1797696639,
+      "last_attempt_at": 1797709715,
+      "solved_at": 1797709715,
+      "languages": {
+        "c": {"file":"solution.c","id":2220770921,"status":"Accepted","lang":"c","timestamp":1797709715,"runtime":"1 ms","memory":"8.9 MB"}
+      },
+      "submissions": [
+        {"id":2220647077,"status":"Time Limit Exceeded","lang":"c","timestamp":1797696639,"runtime":null,"memory":null},
+        {"id":2220770921,"status":"Accepted","lang":"c","timestamp":1797709715,"runtime":"1 ms","memory":"8.9 MB"}
+      ]
+    },
+    "divide-two-integers": {
+      "id": "29",
+      "title": "Divide Two Integers",
+      "slug": "divide-two-integers",
+      "difficulty": "Medium",
+      "tags": ["Math","Bit Manipulation"],
+      "topic": "Math",
+      "dir": "Math/0029-divide-two-integers",
+      "first_attempt_at": 1797784393,
+      "last_attempt_at": 1797791624,
+      "solved_at": 1797791624,
+      "languages": {
+        "c": {"file":"solution.c","id":2221397749,"status":"Accepted","lang":"c","timestamp":1797791624,"runtime":"1203 ms","memory":"8.8 MB"}
+      },
+      "submissions": [
+        {"id":2221321533,"status":"Restrictions Failed","lang":"c","timestamp":1797784393,"runtime":null,"memory":null},
+        {"id":2221324204,"status":"Runtime Error","lang":"c","timestamp":1797784643,"runtime":null,"memory":null},
+        {"id":2221325737,"status":"Wrong Answer","lang":"c","timestamp":1797784785,"runtime":null,"memory":null},
+        {"id":2221397749,"status":"Accepted","lang":"c","timestamp":1797791624,"runtime":"1203 ms","memory":"8.8 MB"}
+      ]
+    },
+    "single-number": {
+      "id": "136",
+      "title": "Single Number",
+      "slug": "single-number",
+      "difficulty": "Easy",
+      "tags": ["Array","Bit Manipulation"],
+      "topic": "Array",
+      "dir": "Array/0136-single-number",
+      "first_attempt_at": 1797794075,
+      "last_attempt_at": 1797794075,
+      "solved_at": 1797794075,
+      "languages": {
+        "c": {"file":"solution.c","id":2221414243,"status":"Accepted","lang":"c","timestamp":1797794075,"runtime":"0 ms","memory":"9.9 MB"}
+      },
+      "submissions": [
+        {"id":2221414243,"status":"Accepted","lang":"c","timestamp":1797794075,"runtime":"0 ms","memory":"9.9 MB"}
+      ]
+    },
+    "number-of-steps-to-reduce-a-number-to-zero": {
+      "id": "1342",
+      "title": "Number of Steps to Reduce a Number to Zero",
+      "slug": "number-of-steps-to-reduce-a-number-to-zero",
+      "difficulty": "Easy",
+      "tags": ["Math","Bit Manipulation"],
+      "topic": "Math",
+      "dir": "Math/1342-number-of-steps-to-reduce-a-number-to-zero",
+      "first_attempt_at": 1797794752,
+      "last_attempt_at": 1797794752,
+      "solved_at": 1797794752,
+      "languages": {
+        "c": {"file":"solution.c","id":2221418201,"status":"Accepted","lang":"c","timestamp":1797794752,"runtime":"1 ms","memory":"8.5 MB"}
+      },
+      "submissions": [
+        {"id":2221418201,"status":"Accepted","lang":"c","timestamp":1797794752,"runtime":"1 ms","memory":"8.5 MB"}
+      ]
+    },
+    "fibonacci-number": {
+      "id": "509",
+      "title": "Fibonacci Number",
+      "slug": "fibonacci-number",
+      "difficulty": "Easy",
+      "tags": ["Math","Dynamic Programming","Recursion","Memoization"],
+      "topic": "Math",
+      "dir": "Math/0509-fibonacci-number",
+      "first_attempt_at": 1797851982,
+      "last_attempt_at": 1797851982,
+      "solved_at": 1797851982,
+      "languages": {
+        "c": {"file":"solution.c","id":2221806597,"status":"Accepted","lang":"c","timestamp":1797851982,"runtime":"1 ms","memory":"8.3 MB"}
+      },
+      "submissions": [
+        {"id":2221806597,"status":"Accepted","lang":"c","timestamp":1797851982,"runtime":"1 ms","memory":"8.3 MB"}
+      ]
+    },
+    "happy-number": {
+      "id": "202",
+      "title": "Happy Number",
+      "slug": "happy-number",
+      "difficulty": "Easy",
+      "tags": ["Hash Table","Math","Two Pointers","Floyd's Cycle Finding Algorithm"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/0202-happy-number",
+      "first_attempt_at": 1797868717,
+      "last_attempt_at": 1797876155,
+      "solved_at": 1797876155,
+      "languages": {
+        "c": {"file":"solution.c","id":2222074055,"status":"Accepted","lang":"c","timestamp":1797876155,"runtime":"0 ms","memory":"8.4 MB"}
+      },
+      "submissions": [
+        {"id":2221977752,"status":"Wrong Answer","lang":"c","timestamp":1797868717,"runtime":null,"memory":null},
+        {"id":2222074055,"status":"Accepted","lang":"c","timestamp":1797876155,"runtime":"0 ms","memory":"8.4 MB"}
+      ]
+    },
+    "keep-multiplying-found-values-by-two": {
+      "id": "2154",
+      "title": "Keep Multiplying Found Values by Two",
+      "slug": "keep-multiplying-found-values-by-two",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table","Sorting","Simulation"],
+      "topic": "Array",
+      "dir": "Array/2154-keep-multiplying-found-values-by-two",
+      "first_attempt_at": 1797879246,
+      "last_attempt_at": 1797879246,
+      "solved_at": 1797879246,
+      "languages": {
+        "c": {"file":"solution.c","id":2222105092,"status":"Accepted","lang":"c","timestamp":1797879246,"runtime":"0 ms","memory":"9 MB"}
+      },
+      "submissions": [
+        {"id":2222105092,"status":"Accepted","lang":"c","timestamp":1797879246,"runtime":"0 ms","memory":"9 MB"}
+      ]
+    }
+  }
+}
