@@ -314,6 +314,278 @@
       "submissions": [
         {"id":2222105092,"status":"Accepted","lang":"c","timestamp":1797879246,"runtime":"0 ms","memory":"9 MB"}
       ]
+    },
+    "count-equal-and-divisible-pairs-in-an-array": {
+      "id": "2176",
+      "title": "Count Equal and Divisible Pairs in an Array",
+      "slug": "count-equal-and-divisible-pairs-in-an-array",
+      "difficulty": "Easy",
+      "tags": ["Array"],
+      "topic": "Array",
+      "dir": "Array/2176-count-equal-and-divisible-pairs-in-an-array",
+      "first_attempt_at": 1797913743,
+      "last_attempt_at": 1797913743,
+      "solved_at": 1797913743,
+      "languages": {
+        "c": {"file":"solution.c","id":2222265834,"status":"Accepted","lang":"c","timestamp":1797913743,"runtime":"2 ms","memory":"8.6 MB"}
+      },
+      "submissions": [
+        {"id":2222265834,"status":"Accepted","lang":"c","timestamp":1797913743,"runtime":"2 ms","memory":"8.6 MB"}
+      ]
+    },
+    "house-robber": {
+      "id": "198",
+      "title": "House Robber",
+      "slug": "house-robber",
+      "difficulty": "Medium",
+      "tags": ["Array","Dynamic Programming"],
+      "topic": "Array",
+      "dir": "Array/0198-house-robber",
+      "first_attempt_at": 1798015083,
+      "last_attempt_at": 1798015178,
+      "solved_at": null,
+      "languages": {
+        "c": {"file":"solution.c","id":2223163288,"status":"Wrong Answer","lang":"c","timestamp":1798015178,"runtime":null,"memory":null}
+      },
+      "submissions": [
+        {"id":2223162359,"status":"Wrong Answer","lang":"c","timestamp":1798015083,"runtime":null,"memory":null},
+        {"id":2223163288,"status":"Wrong Answer","lang":"c","timestamp":1798015178,"runtime":null,"memory":null}
+      ]
+    },
+    "search-a-2d-matrix-ii": {
+      "id": "240",
+      "title": "Search a 2D Matrix II",
+      "slug": "search-a-2d-matrix-ii",
+      "difficulty": "Medium",
+      "tags": ["Array","Binary Search","Divide and Conquer","Matrix"],
+      "topic": "Array",
+      "dir": "Array/0240-search-a-2d-matrix-ii",
+      "first_attempt_at": 1798037988,
+      "last_attempt_at": 1798037988,
+      "solved_at": 1798037988,
+      "languages": {
+        "c": {"file":"solution.c","id":2223380942,"status":"Accepted","lang":"c","timestamp":1798037988,"runtime":"1014 ms","memory":"12.2 MB"}
+      },
+      "submissions": [
+        {"id":2223380942,"status":"Accepted","lang":"c","timestamp":1798037988,"runtime":"1014 ms","memory":"12.2 MB"}
+      ]
+    },
+    "perfect-number": {
+      "id": "507",
+      "title": "Perfect Number",
+      "slug": "perfect-number",
+      "difficulty": "Easy",
+      "tags": ["Math"],
+      "topic": "Math",
+      "dir": "Math/0507-perfect-number",
+      "first_attempt_at": 1798064253,
+      "last_attempt_at": 1798064253,
+      "solved_at": 1798064253,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2223602942,"status":"Accepted","lang":"cpp","timestamp":1798064253,"runtime":"1 ms","memory":"7.7 MB"}
+      },
+      "submissions": [
+        {"id":2223602942,"status":"Accepted","lang":"cpp","timestamp":1798064253,"runtime":"1 ms","memory":"7.7 MB"}
+      ]
+    },
+    "max-consecutive-ones": {
+      "id": "485",
+      "title": "Max Consecutive Ones",
+      "slug": "max-consecutive-ones",
+      "difficulty": "Easy",
+      "tags": ["Array"],
+      "topic": "Array",
+      "dir": "Array/0485-max-consecutive-ones",
+      "first_attempt_at": 1798068462,
+      "last_attempt_at": 1798068643,
+      "solved_at": 1798068643,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2223615000,"status":"Accepted","lang":"cpp","timestamp":1798068643,"runtime":"1 ms","memory":"50.3 MB"}
+      },
+      "submissions": [
+        {"id":2223614547,"status":"Wrong Answer","lang":"cpp","timestamp":1798068462,"runtime":null,"memory":null},
+        {"id":2223615000,"status":"Accepted","lang":"cpp","timestamp":1798068643,"runtime":"1 ms","memory":"50.3 MB"}
+      ]
+    },
+    "count-primes": {
+      "id": "204",
+      "title": "Count Primes",
+      "slug": "count-primes",
+      "difficulty": "Medium",
+      "tags": ["Array","Math","Enumeration","Number Theory","Primality Test","Sieve Theory","Prime Number Sieve"],
+      "topic": "Array",
+      "dir": "Array/0204-count-primes",
+      "first_attempt_at": 1798101025,
+      "last_attempt_at": 1798101025,
+      "solved_at": 1798101025,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2223848359,"status":"Accepted","lang":"cpp","timestamp":1798101025,"runtime":"284 ms","memory":"157.4 MB"}
+      },
+      "submissions": [
+        {"id":2223848359,"status":"Accepted","lang":"cpp","timestamp":1798101025,"runtime":"284 ms","memory":"157.4 MB"}
+      ]
+    },
+    "bulb-switcher": {
+      "id": "319",
+      "title": "Bulb Switcher",
+      "slug": "bulb-switcher",
+      "difficulty": "Medium",
+      "tags": ["Math","Brainteaser"],
+      "topic": "Math",
+      "dir": "Math/0319-bulb-switcher",
+      "first_attempt_at": 1798135222,
+      "last_attempt_at": 1798135222,
+      "solved_at": 1798135222,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2224170907,"status":"Accepted","lang":"cpp","timestamp":1798135222,"runtime":"0 ms","memory":"7.8 MB"}
+      },
+      "submissions": [
+        {"id":2224170907,"status":"Accepted","lang":"cpp","timestamp":1798135222,"runtime":"0 ms","memory":"7.8 MB"}
+      ]
+    },
+    "reverse-string": {
+      "id": "344",
+      "title": "Reverse String",
+      "slug": "reverse-string",
+      "difficulty": "Easy",
+      "tags": ["Two Pointers","String"],
+      "topic": "Two Pointers",
+      "dir": "Two-Pointers/0344-reverse-string",
+      "first_attempt_at": 1798211287,
+      "last_attempt_at": 1798211287,
+      "solved_at": 1798211287,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2224632445,"status":"Accepted","lang":"cpp","timestamp":1798211287,"runtime":"2 ms","memory":"27 MB"}
+      },
+      "submissions": [
+        {"id":2224632445,"status":"Accepted","lang":"cpp","timestamp":1798211287,"runtime":"2 ms","memory":"27 MB"}
+      ]
+    },
+    "valid-palindrome": {
+      "id": "125",
+      "title": "Valid Palindrome",
+      "slug": "valid-palindrome",
+      "difficulty": "Easy",
+      "tags": ["Two Pointers","String"],
+      "topic": "Two Pointers",
+      "dir": "Two-Pointers/0125-valid-palindrome",
+      "first_attempt_at": 1798233297,
+      "last_attempt_at": 1798233297,
+      "solved_at": 1798233297,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2224810025,"status":"Accepted","lang":"cpp","timestamp":1798233297,"runtime":"1 ms","memory":"10.2 MB"}
+      },
+      "submissions": [
+        {"id":2224810025,"status":"Accepted","lang":"cpp","timestamp":1798233297,"runtime":"1 ms","memory":"10.2 MB"}
+      ]
+    },
+    "check-if-two-string-arrays-are-equivalent": {
+      "id": "1662",
+      "title": "Check If Two String Arrays are Equivalent",
+      "slug": "check-if-two-string-arrays-are-equivalent",
+      "difficulty": "Easy",
+      "tags": ["Array","String"],
+      "topic": "Array",
+      "dir": "Array/1662-check-if-two-string-arrays-are-equivalent",
+      "first_attempt_at": 1798233760,
+      "last_attempt_at": 1798233760,
+      "solved_at": 1798233760,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2224811522,"status":"Accepted","lang":"cpp","timestamp":1798233760,"runtime":"0 ms","memory":"15 MB"}
+      },
+      "submissions": [
+        {"id":2224811522,"status":"Accepted","lang":"cpp","timestamp":1798233760,"runtime":"0 ms","memory":"15 MB"}
+      ]
+    },
+    "minimum-element-after-replacement-with-digit-sum": {
+      "id": "3300",
+      "title": "Minimum Element After Replacement With Digit Sum",
+      "slug": "minimum-element-after-replacement-with-digit-sum",
+      "difficulty": "Easy",
+      "tags": ["Array","Math"],
+      "topic": "Array",
+      "dir": "Array/3300-minimum-element-after-replacement-with-digit-sum",
+      "first_attempt_at": 1798234886,
+      "last_attempt_at": 1798234886,
+      "solved_at": 1798234886,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2224815211,"status":"Accepted","lang":"cpp","timestamp":1798234886,"runtime":"4 ms","memory":"29.1 MB"}
+      },
+      "submissions": [
+        {"id":2224815211,"status":"Accepted","lang":"cpp","timestamp":1798234886,"runtime":"4 ms","memory":"29.1 MB"}
+      ]
+    },
+    "concatenate-array-with-reverse": {
+      "id": "3925",
+      "title": "Concatenate Array With Reverse",
+      "slug": "concatenate-array-with-reverse",
+      "difficulty": "Easy",
+      "tags": ["Array","Simulation"],
+      "topic": "Array",
+      "dir": "Array/3925-concatenate-array-with-reverse",
+      "first_attempt_at": 1798236044,
+      "last_attempt_at": 1798236044,
+      "solved_at": 1798236044,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2224818714,"status":"Accepted","lang":"cpp","timestamp":1798236044,"runtime":"1 ms","memory":"30.5 MB"}
+      },
+      "submissions": [
+        {"id":2224818714,"status":"Accepted","lang":"cpp","timestamp":1798236044,"runtime":"1 ms","memory":"30.5 MB"}
+      ]
+    },
+    "toggle-light-bulbs": {
+      "id": "3842",
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table","Sorting","Simulation"],
+      "topic": "Array",
+      "dir": "Array/3842-toggle-light-bulbs",
+      "first_attempt_at": 1798278182,
+      "last_attempt_at": 1798278182,
+      "solved_at": 1798278182,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2225083294,"status":"Accepted","lang":"cpp","timestamp":1798278182,"runtime":"21 ms","memory":"38.2 MB"}
+      },
+      "submissions": [
+        {"id":2225083294,"status":"Accepted","lang":"cpp","timestamp":1798278182,"runtime":"21 ms","memory":"38.2 MB"}
+      ]
+    },
+    "reverse-string-prefix": {
+      "id": "3794",
+      "title": "Reverse String Prefix",
+      "slug": "reverse-string-prefix",
+      "difficulty": "Easy",
+      "tags": ["Two Pointers","String"],
+      "topic": "Two Pointers",
+      "dir": "Two-Pointers/3794-reverse-string-prefix",
+      "first_attempt_at": 1798278556,
+      "last_attempt_at": 1798278556,
+      "solved_at": 1798278556,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2225086699,"status":"Accepted","lang":"cpp","timestamp":1798278556,"runtime":"0 ms","memory":"8.7 MB"}
+      },
+      "submissions": [
+        {"id":2225086699,"status":"Accepted","lang":"cpp","timestamp":1798278556,"runtime":"0 ms","memory":"8.7 MB"}
+      ]
+    },
+    "reverse-prefix-of-word": {
+      "id": "2000",
+      "title": "Reverse Prefix of Word",
+      "slug": "reverse-prefix-of-word",
+      "difficulty": "Easy",
+      "tags": ["Two Pointers","String","Stack"],
+      "topic": "Two Pointers",
+      "dir": "Two-Pointers/2000-reverse-prefix-of-word",
+      "first_attempt_at": 1798279084,
+      "last_attempt_at": 1798279084,
+      "solved_at": 1798279084,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2225091340,"status":"Accepted","lang":"cpp","timestamp":1798279084,"runtime":"1 ms","memory":"8.1 MB"}
+      },
+      "submissions": [
+        {"id":2225091340,"status":"Accepted","lang":"cpp","timestamp":1798279084,"runtime":"1 ms","memory":"8.1 MB"}
+      ]
     }
   }
 }
