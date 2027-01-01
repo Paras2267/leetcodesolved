@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2228689381,
+  "synced_through": 2229629860,
   "problems": {
     "add-two-integers": {
       "id": "2235",
@@ -991,6 +991,25 @@
       },
       "submissions": [
         {"id":2228689381,"status":"Accepted","lang":"cpp","timestamp":1798701031,"runtime":"0 ms","memory":"8.9 MB"}
+      ]
+    },
+    "valid-word": {
+      "id": "3136",
+      "title": "Valid Word",
+      "slug": "valid-word",
+      "difficulty": "Easy",
+      "tags": ["String"],
+      "topic": "String",
+      "dir": "String/3136-valid-word",
+      "first_attempt_at": 1798821255,
+      "last_attempt_at": 1798821358,
+      "solved_at": 1798821358,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2229629860,"status":"Accepted","lang":"cpp","timestamp":1798821358,"runtime":"2 ms","memory":"7.9 MB"}
+      },
+      "submissions": [
+        {"id":2229628348,"status":"Wrong Answer","lang":"cpp","timestamp":1798821255,"runtime":null,"memory":null},
+        {"id":2229629860,"status":"Accepted","lang":"cpp","timestamp":1798821358,"runtime":"2 ms","memory":"7.9 MB"}
       ]
     }
   }

@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 4 | 4 | 0 | 3 | 1 | 0 |
+| 5 | 5 | 0 | 4 | 1 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12,6 +12,7 @@
 | 796 | [Rotate String](../String/0796-rotate-string/README.md) | Easy | Solved | 1 | cpp | 2026-12-30 |
 | 2124 | [Check if All A's Appears Before All B's](../String/2124-check-if-all-as-appears-before-all-bs/README.md) | Easy | Solved | 1 | cpp | 2026-12-30 |
 | 2390 | [Removing Stars From a String](../String/2390-removing-stars-from-a-string/README.md) | Medium | Solved | 2 | cpp | 2026-12-28 |
+| 3136 | [Valid Word](../String/3136-valid-word/README.md) | Easy | Solved | 2 | cpp | 2027-01-01 |
 
 ## Also tagged String
 

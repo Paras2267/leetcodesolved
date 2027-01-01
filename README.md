@@ -4,7 +4,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 52 | 51 | 1 | 38 | 13 | 0 | 2026-12-31 |
+| 53 | 52 | 1 | 39 | 13 | 0 | 2027-01-01 |
 
 ## Topics
 
@@ -12,7 +12,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | --- | --- | --- | --- | --- | --- | --- |
 | [Array](Array/README.md) | 23 | 22 | 1 | 16 | 7 | 0 |
 | [Math](Math/README.md) | 18 | 18 | 0 | 13 | 5 | 0 |
-| [String](String/README.md) | 4 | 4 | 0 | 3 | 1 | 0 |
+| [String](String/README.md) | 5 | 5 | 0 | 4 | 1 | 0 |
 | [Two Pointers](Two-Pointers/README.md) | 4 | 4 | 0 | 4 | 0 | 0 |
 | [Hash Table](Hash-Table/README.md) | 3 | 3 | 0 | 2 | 1 | 0 |
 
@@ -26,6 +26,8 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2027-01-01 | [3136. Valid Word](String/3136-valid-word/README.md) | Accepted | cpp |
+| 2027-01-01 | [3136. Valid Word](String/3136-valid-word/README.md) | Wrong Answer | cpp |
 | 2026-12-31 | [58. Length of Last Word](String/0058-length-of-last-word/README.md) | Accepted | cpp |
 | 2026-12-30 | [242. Valid Anagram](Hash-Table/0242-valid-anagram/README.md) | Accepted | cpp |
 | 2026-12-30 | [796. Rotate String](String/0796-rotate-string/README.md) | Accepted | cpp |
@@ -39,13 +41,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-29 | [788. Rotated Digits](Math/0788-rotated-digits/README.md) | Accepted | cpp |
 | 2026-12-29 | [788. Rotated Digits](Math/0788-rotated-digits/README.md) | Wrong Answer | cpp |
 | 2026-12-29 | [189. Rotate Array](Array/0189-rotate-array/README.md) | Accepted | cpp |
-| 2026-12-29 | [189. Rotate Array](Array/0189-rotate-array/README.md) | Accepted | cpp |
-| 2026-12-29 | [189. Rotate Array](Array/0189-rotate-array/README.md) | Time Limit Exceeded | cpp |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
+| 2027-01 | 1 | 2 |
 | 2026-12 | 51 | 107 |
 
 ## All problems
@@ -97,6 +98,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2235 | [Add Two Integers](Math/2235-add-two-integers/README.md) | [Math](Math/README.md) | Easy | Solved | 2 | 2026-12-14 | 2026-12-14 |
 | 2390 | [Removing Stars From a String](String/2390-removing-stars-from-a-string/README.md) | [String](String/README.md) | Medium | Solved | 2 | 2026-12-28 | 2026-12-28 |
 | 2485 | [Find the Pivot Integer](Math/2485-find-the-pivot-integer/README.md) | [Math](Math/README.md) | Easy | Solved | 1 | 2026-12-28 | 2026-12-28 |
+| 3136 | [Valid Word](String/3136-valid-word/README.md) | [String](String/README.md) | Easy | Solved | 2 | 2027-01-01 | 2027-01-01 |
 | 3300 | [Minimum Element After Replacement With Digit Sum](Array/3300-minimum-element-after-replacement-with-digit-sum/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-12-26 | 2026-12-26 |
 | 3467 | [Transform Array by Parity](Array/3467-transform-array-by-parity/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-12-26 | 2026-12-26 |
 | 3794 | [Reverse String Prefix](Two-Pointers/3794-reverse-string-prefix/README.md) | [Two Pointers](Two-Pointers/README.md) | Easy | Solved | 1 | 2026-12-26 | 2026-12-26 |
