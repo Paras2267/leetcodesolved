@@ -4,7 +4,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 53 | 52 | 1 | 39 | 13 | 0 | 2027-01-01 |
+| 54 | 53 | 1 | 40 | 13 | 0 | 2027-01-02 |
 
 ## Topics
 
@@ -13,8 +13,8 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | [Array](Array/README.md) | 23 | 22 | 1 | 16 | 7 | 0 |
 | [Math](Math/README.md) | 18 | 18 | 0 | 13 | 5 | 0 |
 | [String](String/README.md) | 5 | 5 | 0 | 4 | 1 | 0 |
+| [Hash Table](Hash-Table/README.md) | 4 | 4 | 0 | 3 | 1 | 0 |
 | [Two Pointers](Two-Pointers/README.md) | 4 | 4 | 0 | 4 | 0 | 0 |
-| [Hash Table](Hash-Table/README.md) | 3 | 3 | 0 | 2 | 1 | 0 |
 
 ## Not solved yet
 
@@ -26,6 +26,9 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2027-01-02 | [1796. Second Largest Digit in a String](Hash-Table/1796-second-largest-digit-in-a-string/README.md) | Accepted | cpp |
+| 2027-01-02 | [1796. Second Largest Digit in a String](Hash-Table/1796-second-largest-digit-in-a-string/README.md) | Wrong Answer | cpp |
+| 2027-01-02 | [1796. Second Largest Digit in a String](Hash-Table/1796-second-largest-digit-in-a-string/README.md) | Wrong Answer | cpp |
 | 2027-01-01 | [3136. Valid Word](String/3136-valid-word/README.md) | Accepted | cpp |
 | 2027-01-01 | [3136. Valid Word](String/3136-valid-word/README.md) | Wrong Answer | cpp |
 | 2026-12-31 | [58. Length of Last Word](String/0058-length-of-last-word/README.md) | Accepted | cpp |
@@ -38,15 +41,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-30 | [169. Majority Element](Array/0169-majority-element/README.md) | Accepted | cpp |
 | 2026-12-29 | [26. Remove Duplicates from Sorted Array](Array/0026-remove-duplicates-from-sorted-array/README.md) | Accepted | cpp |
 | 2026-12-29 | [26. Remove Duplicates from Sorted Array](Array/0026-remove-duplicates-from-sorted-array/README.md) | Accepted | cpp |
-| 2026-12-29 | [788. Rotated Digits](Math/0788-rotated-digits/README.md) | Accepted | cpp |
-| 2026-12-29 | [788. Rotated Digits](Math/0788-rotated-digits/README.md) | Wrong Answer | cpp |
-| 2026-12-29 | [189. Rotate Array](Array/0189-rotate-array/README.md) | Accepted | cpp |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2027-01 | 1 | 2 |
+| 2027-01 | 2 | 5 |
 | 2026-12 | 51 | 107 |
 
 ## All problems
@@ -88,6 +88,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 1342 | [Number of Steps to Reduce a Number to Zero](Math/1342-number-of-steps-to-reduce-a-number-to-zero/README.md) | [Math](Math/README.md) | Easy | Solved | 1 | 2026-12-21 | 2026-12-21 |
 | 1502 | [Can Make Arithmetic Progression From Sequence](Array/1502-can-make-arithmetic-progression-from-sequence/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-12-28 | 2026-12-28 |
 | 1662 | [Check If Two String Arrays are Equivalent](Array/1662-check-if-two-string-arrays-are-equivalent/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-12-26 | 2026-12-26 |
+| 1796 | [Second Largest Digit in a String](Hash-Table/1796-second-largest-digit-in-a-string/README.md) | [Hash Table](Hash-Table/README.md) | Easy | Solved | 3 | 2027-01-02 | 2027-01-02 |
 | 1903 | [Largest Odd Number in String](Math/1903-largest-odd-number-in-string/README.md) | [Math](Math/README.md) | Easy | Solved | 1 | 2026-12-27 | 2026-12-27 |
 | 2000 | [Reverse Prefix of Word](Two-Pointers/2000-reverse-prefix-of-word/README.md) | [Two Pointers](Two-Pointers/README.md) | Easy | Solved | 1 | 2026-12-26 | 2026-12-26 |
 | 2023 | [Number of Pairs of Strings With Concatenation Equal to Target](Array/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-12-28 | 2026-12-28 |

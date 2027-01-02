@@ -26,6 +26,7 @@ Filed under their main topic, but they use this one too.
 | 344 | [Reverse String](../Two-Pointers/0344-reverse-string/README.md) | Two Pointers | Easy | Solved |
 | 451 | [Sort Characters By Frequency](../Hash-Table/0451-sort-characters-by-frequency/README.md) | Hash Table | Medium | Solved |
 | 1662 | [Check If Two String Arrays are Equivalent](../Array/1662-check-if-two-string-arrays-are-equivalent/README.md) | Array | Easy | Solved |
+| 1796 | [Second Largest Digit in a String](../Hash-Table/1796-second-largest-digit-in-a-string/README.md) | Hash Table | Easy | Solved |
 | 1903 | [Largest Odd Number in String](../Math/1903-largest-odd-number-in-string/README.md) | Math | Easy | Solved |
 | 2000 | [Reverse Prefix of Word](../Two-Pointers/2000-reverse-prefix-of-word/README.md) | Two Pointers | Easy | Solved |
 | 2023 | [Number of Pairs of Strings With Concatenation Equal to Target](../Array/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target/README.md) | Array | Medium | Solved |

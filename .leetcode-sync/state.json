@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2229629860,
+  "synced_through": 2230122113,
   "problems": {
     "add-two-integers": {
       "id": "2235",
@@ -1010,6 +1010,26 @@
       "submissions": [
         {"id":2229628348,"status":"Wrong Answer","lang":"cpp","timestamp":1798821255,"runtime":null,"memory":null},
         {"id":2229629860,"status":"Accepted","lang":"cpp","timestamp":1798821358,"runtime":"2 ms","memory":"7.9 MB"}
+      ]
+    },
+    "second-largest-digit-in-a-string": {
+      "id": "1796",
+      "title": "Second Largest Digit in a String",
+      "slug": "second-largest-digit-in-a-string",
+      "difficulty": "Easy",
+      "tags": ["Hash Table","String"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/1796-second-largest-digit-in-a-string",
+      "first_attempt_at": 1798882340,
+      "last_attempt_at": 1798882590,
+      "solved_at": 1798882590,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2230122113,"status":"Accepted","lang":"cpp","timestamp":1798882590,"runtime":"0 ms","memory":"9.4 MB"}
+      },
+      "submissions": [
+        {"id":2230119350,"status":"Wrong Answer","lang":"cpp","timestamp":1798882340,"runtime":null,"memory":null},
+        {"id":2230121001,"status":"Wrong Answer","lang":"cpp","timestamp":1798882486,"runtime":null,"memory":null},
+        {"id":2230122113,"status":"Accepted","lang":"cpp","timestamp":1798882590,"runtime":"0 ms","memory":"9.4 MB"}
       ]
     }
   }
